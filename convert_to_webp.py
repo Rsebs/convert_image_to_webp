@@ -5,6 +5,15 @@ Convierte imágenes de cualquier tipo a formato WebP de forma recursiva.
 
 Uso:
     python convert_to_webp.py <ruta_carpeta> [opciones]
+    python convert_to_webp.py /d/project/ --delete --quality=100
+
+    Watcher:
+        python watcher.py <ruta_carpeta> "<comando>" [opciones]
+        python watcher.py "D:\project" 'python convert_to_webp.py "D:\project" --delete --quality=100'
+
+
+    Converir canción mp3 a ogg
+    ffmpeg -i cancion.mp3 -c:a libvorbis -q:a 5 cancion.ogg
 
 Opciones:
     --quality   Calidad de compresión WebP (1-100, default: 85)
